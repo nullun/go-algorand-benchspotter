@@ -1,0 +1,309 @@
+goos: linux
+goarch: amd64
+pkg: github.com/algorand/go-algorand/agreement
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+
+BenchmarkVoteVerify-4 801 436976 ns/op 6888 B/op 65 allocs/op
+BenchmarkVoteVerify-4 837 432141 ns/op 6888 B/op 65 allocs/op
+BenchmarkCryptoVerifierVoteVertification-4 1719 219696 ns/op 24018 B/op 71 allocs/op
+BenchmarkCryptoVerifierVoteVertification-4 1764 222529 ns/op 24005 B/op 71 allocs/op
+BenchmarkCryptoVerifierProposalVertification-4 1311 283538 ns/op 17099 B/op 57 allocs/op
+BenchmarkCryptoVerifierProposalVertification-4 1304 284004 ns/op 17099 B/op 57 allocs/op
+BenchmarkVoteDecoding-4 768528 459.7 ns/op 1152 B/op 2 allocs/op
+BenchmarkVoteDecoding-4 729015 456.8 ns/op 1152 B/op 2 allocs/op
+BenchmarkRouterUpdate/root-4 3047688 117.9 ns/op 0 B/op 0 allocs/op
+BenchmarkRouterUpdate/root-4 3114414 117.9 ns/op 0 B/op 0 allocs/op
+BenchmarkRouterUpdate/round-4 5111157 69.97 ns/op 0 B/op 0 allocs/op
+BenchmarkRouterUpdate/round-4 5144991 70.32 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/benchsentinel
+
+BenchmarkNoiseSentinelHash-4 7249 48570 ns/op 1349.3 MB/s 0 B/op 0 allocs/op
+BenchmarkNoiseSentinelHash-4 7357 48539 ns/op 1350.17 MB/s 0 B/op 0 allocs/op
+BenchmarkNoiseSentinelLoop-4 49144 7312 ns/op 0 B/op 0 allocs/op
+BenchmarkNoiseSentinelLoop-4 49273 7303 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/crypto
+
+BenchmarkBatchVerifierImpls/libsodium_single-4 79 4.106223e+06 ns/op 21264 B/op 261 allocs/op
+BenchmarkBatchVerifierImpls/libsodium_single-4 88 4.077518e+06 ns/op 21264 B/op 261 allocs/op
+BenchmarkBatchVerifierImpls/libsodium_batch-4 207 1.743787e+06 ns/op 26064 B/op 12 allocs/op
+BenchmarkBatchVerifierImpls/libsodium_batch-4 208 1.747915e+06 ns/op 26064 B/op 12 allocs/op
+BenchmarkBatchVerifierImpls/ed25519consensus-4 192 1.834331e+06 ns/op 268253 B/op 73 allocs/op
+BenchmarkBatchVerifierImpls/ed25519consensus-4 193 1.85271e+06 ns/op 268224 B/op 73 allocs/op
+BenchmarkHash-4 1322744 273.4 ns/op 0 B/op 0 allocs/op
+BenchmarkHash-4 1317314 272.1 ns/op 0 B/op 0 allocs/op
+BenchmarkSignVerify-4 4424 78024 ns/op 336 B/op 10 allocs/op
+BenchmarkSignVerify-4 4527 81826 ns/op 336 B/op 10 allocs/op
+BenchmarkVerify25519/libsodium-4 5822 61619 ns/op 128 B/op 4 allocs/op
+BenchmarkVerify25519/libsodium-4 5622 61849 ns/op 128 B/op 4 allocs/op
+BenchmarkVerify25519/ed25519consensus-4 6004 59729 ns/op 32 B/op 2 allocs/op
+BenchmarkVerify25519/ed25519consensus-4 5911 59760 ns/op 32 B/op 2 allocs/op
+BenchmarkOneTimeSigBatchVerification/libsodium_singles-4 1926 187610 ns/op 1303 B/op 24 allocs/op
+BenchmarkOneTimeSigBatchVerification/libsodium_singles-4 1944 187062 ns/op 1303 B/op 24 allocs/op
+BenchmarkOneTimeSigBatchVerification/libsodium_batch-4 2239 164809 ns/op 1146 B/op 17 allocs/op
+BenchmarkOneTimeSigBatchVerification/libsodium_batch-4 2224 163264 ns/op 1144 B/op 17 allocs/op
+BenchmarkOneTimeSigBatchVerification/ed25519consensus_batch-4 2781 128327 ns/op 14280 B/op 18 allocs/op
+BenchmarkOneTimeSigBatchVerification/ed25519consensus_batch-4 2767 127891 ns/op 14280 B/op 18 allocs/op
+BenchmarkVrfVerify-4 1636 219975 ns/op 176 B/op 3 allocs/op
+BenchmarkVrfVerify-4 1632 221244 ns/op 176 B/op 3 allocs/op
+
+pkg: github.com/algorand/go-algorand/data
+
+BenchmarkAppRateLimiter_TxgroupToKeys-4 20384 17001 ns/op 9512 B/op 3 allocs/op
+BenchmarkAppRateLimiter_TxgroupToKeys-4 23685 17832 ns/op 9512 B/op 3 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/basics
+
+BenchmarkAddressFormatting-4 952760 364.5 ns/op 128 B/op 2 allocs/op
+BenchmarkAddressFormatting-4 959316 363.4 ns/op 128 B/op 2 allocs/op
+BenchmarkUnmarshalChecksumAddress-4 378813 901.1 ns/op 192 B/op 3 allocs/op
+BenchmarkUnmarshalChecksumAddress-4 388815 904.4 ns/op 192 B/op 3 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/bookkeeping
+
+BenchmarkCodecRealistic/encode-signed-pay-4 371960 866.8 ns/op 2688 B/op 1 allocs/op
+BenchmarkCodecRealistic/encode-signed-pay-4 377539 861.7 ns/op 2688 B/op 1 allocs/op
+BenchmarkCodecRealistic/decode-signed-pay-4 1396888 258.4 ns/op 64 B/op 3 allocs/op
+BenchmarkCodecRealistic/decode-signed-pay-4 1392038 259.3 ns/op 64 B/op 3 allocs/op
+BenchmarkCodecRealistic/encode-signed-appl-4 332850 952.4 ns/op 3072 B/op 1 allocs/op
+BenchmarkCodecRealistic/encode-signed-appl-4 337024 939.8 ns/op 3072 B/op 1 allocs/op
+BenchmarkCodecRealistic/decode-signed-appl-4 516148 690.7 ns/op 376 B/op 13 allocs/op
+BenchmarkCodecRealistic/decode-signed-appl-4 521156 688.2 ns/op 376 B/op 13 allocs/op
+BenchmarkCodecRealistic/encode-block-header-4 342344 903.5 ns/op 1824 B/op 3 allocs/op
+BenchmarkCodecRealistic/encode-block-header-4 354952 911.2 ns/op 1824 B/op 3 allocs/op
+BenchmarkCodecRealistic/decode-block-header-4 338422 886.5 ns/op 720 B/op 9 allocs/op
+BenchmarkCodecRealistic/decode-block-header-4 359448 892.2 ns/op 720 B/op 9 allocs/op
+BenchmarkHashObj/txn-4 185722 1873 ns/op 3936 B/op 3 allocs/op
+BenchmarkHashObj/txn-4 158576 1972 ns/op 3936 B/op 3 allocs/op
+BenchmarkHashObj/block-header-4 100516 3421 ns/op 3552 B/op 5 allocs/op
+BenchmarkHashObj/block-header-4 100094 3395 ns/op 3552 B/op 5 allocs/op
+BenchmarkAppendMsgBlockHeader-4 5891010 60.79 ns/op 16.45 MB/s 0 B/op 0 allocs/op
+BenchmarkAppendMsgBlockHeader-4 5799607 61.24 ns/op 16.33 MB/s 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/committee
+
+BenchmarkSortition-4 730 528739 ns/op 1825 B/op 21 allocs/op
+BenchmarkSortition-4 702 499885 ns/op 1825 B/op 21 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/pools
+
+BenchmarkStatusCachePut-4 267141 1347 ns/op 220 B/op 1 allocs/op
+BenchmarkStatusCachePut-4 256952 1356 ns/op 220 B/op 1 allocs/op
+BenchmarkStatusCacheCheckHit-4 1324194 269.4 ns/op 19 B/op 2 allocs/op
+BenchmarkStatusCacheCheckHit-4 1338829 267.9 ns/op 19 B/op 2 allocs/op
+BenchmarkStatusCacheCheckMiss-4 3991524 90.16 ns/op 0 B/op 0 allocs/op
+BenchmarkStatusCacheCheckMiss-4 3956258 90.41 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/transactions
+
+BenchmarkTxnIDs/signed-txn-id-4 445062 803.9 ns/op 0 B/op 0 allocs/op
+BenchmarkTxnIDs/signed-txn-id-4 414789 804.5 ns/op 0 B/op 0 allocs/op
+BenchmarkTxnIDs/group-id-4 17988 20031 ns/op 2276 B/op 4 allocs/op
+BenchmarkTxnIDs/group-id-4 17922 20093 ns/op 2280 B/op 4 allocs/op
+BenchmarkWellFormed/pay-4 2040536 176.6 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/pay-4 2036206 176.2 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/axfer-4 2308072 156.4 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/axfer-4 2289214 156.9 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/acfg-4 2259244 159.1 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/acfg-4 2259948 159.7 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/appl-4 1774550 203 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/appl-4 1783902 201.9 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/keyreg-4 1716912 211.2 ns/op 0 B/op 0 allocs/op
+BenchmarkWellFormed/keyreg-4 1714982 211.1 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/transactions/logic
+
+BenchmarkAssemble-4 1024 325084 ns/op 328781 B/op 3260 allocs/op
+BenchmarkAssemble-4 1074 322081 ns/op 328780 B/op 3260 allocs/op
+BenchmarkDisassemble-4 4953 62670 ns/op 49982 B/op 888 allocs/op
+BenchmarkDisassemble-4 5377 62193 ns/op 49982 B/op 888 allocs/op
+BenchmarkBoxOps/box_get-4 112148 3174 ns/op 3 extra/op 3364 B/op 33 allocs/op
+BenchmarkBoxOps/box_get-4 112965 3177 ns/op 3 extra/op 3361 B/op 33 allocs/op
+BenchmarkBoxOps/box_len-4 137324 2677 ns/op 3 extra/op 1024 B/op 31 allocs/op
+BenchmarkBoxOps/box_len-4 133738 2659 ns/op 3 extra/op 1024 B/op 31 allocs/op
+BenchmarkBoxOps/box_extract-4 114004 3166 ns/op 4 extra/op 1522 B/op 37 allocs/op
+BenchmarkBoxOps/box_extract-4 109641 3174 ns/op 4 extra/op 1521 B/op 37 allocs/op
+BenchmarkBoxOps/box_replace-4 125928 2712 ns/op 3 extra/op 1309 B/op 34 allocs/op
+BenchmarkBoxOps/box_replace-4 127965 2700 ns/op 3 extra/op 1308 B/op 34 allocs/op
+BenchmarkBoxOps/box_splice-4 105360 3400 ns/op 4 extra/op 1626 B/op 42 allocs/op
+BenchmarkBoxOps/box_splice-4 104572 3404 ns/op 4 extra/op 1626 B/op 42 allocs/op
+BenchmarkBoxOps/box_put-4 129693 2700 ns/op 3 extra/op 2087 B/op 31 allocs/op
+BenchmarkBoxOps/box_put-4 132512 2701 ns/op 3 extra/op 2087 B/op 31 allocs/op
+BenchmarkBoxOps/box_resize-4 63237 5775 ns/op 5 extra/op 1787 B/op 53 allocs/op
+BenchmarkBoxOps/box_resize-4 62266 5676 ns/op 5 extra/op 1787 B/op 53 allocs/op
+BenchmarkBoxOps/box_create_del-4 64113 5471 ns/op 6 extra/op 1778 B/op 54 allocs/op
+BenchmarkBoxOps/box_create_del-4 64077 5497 ns/op 6 extra/op 1779 B/op 54 allocs/op
+BenchmarkInnerTxn/pay-4 17365 20552 ns/op 25205 B/op 129 allocs/op
+BenchmarkInnerTxn/pay-4 17406 20587 ns/op 25205 B/op 129 allocs/op
+BenchmarkInnerTxn/axfer-4 17037 21117 ns/op 25180 B/op 134 allocs/op
+BenchmarkInnerTxn/axfer-4 17071 21167 ns/op 25181 B/op 134 allocs/op
+BenchmarkInnerTxn/appl-4 16708 20879 ns/op 33110 B/op 100 allocs/op
+BenchmarkInnerTxn/appl-4 17113 20843 ns/op 33110 B/op 100 allocs/op
+BenchmarkStateOps/app_global_get-4 212994 1712 ns/op 2 extra/op 678 B/op 21 allocs/op
+BenchmarkStateOps/app_global_get-4 214605 1687 ns/op 2 extra/op 678 B/op 21 allocs/op
+BenchmarkStateOps/app_global_put-4 157108 2223 ns/op 2 extra/op 1354 B/op 27 allocs/op
+BenchmarkStateOps/app_global_put-4 158738 2182 ns/op 2 extra/op 1354 B/op 27 allocs/op
+BenchmarkStateOps/app_global_del-4 291519 1145 ns/op 1 extra/op 499 B/op 15 allocs/op
+BenchmarkStateOps/app_global_del-4 293826 1133 ns/op 1 extra/op 499 B/op 15 allocs/op
+BenchmarkStateOps/app_local_get-4 144921 2382 ns/op 3 extra/op 913 B/op 29 allocs/op
+BenchmarkStateOps/app_local_get-4 153024 2382 ns/op 3 extra/op 913 B/op 29 allocs/op
+BenchmarkStateOps/app_local_put-4 134736 2659 ns/op 3 extra/op 1166 B/op 33 allocs/op
+BenchmarkStateOps/app_local_put-4 139587 2601 ns/op 3 extra/op 1166 B/op 33 allocs/op
+BenchmarkStateOps/app_local_del-4 190340 1868 ns/op 2 extra/op 702 B/op 23 allocs/op
+BenchmarkStateOps/app_local_del-4 188956 1868 ns/op 2 extra/op 702 B/op 23 allocs/op
+BenchmarkStateOps/asset_holding_get-4 107416 3278 ns/op 4 extra/op 1277 B/op 36 allocs/op
+BenchmarkStateOps/asset_holding_get-4 110924 3340 ns/op 4 extra/op 1277 B/op 36 allocs/op
+BenchmarkStateOps/asset_params_get-4 129086 2817 ns/op 3 extra/op 1509 B/op 34 allocs/op
+BenchmarkStateOps/asset_params_get-4 128938 2824 ns/op 3 extra/op 1510 B/op 34 allocs/op
+BenchmarkStateOps/app_params_get-4 132291 2674 ns/op 3 extra/op 1325 B/op 30 allocs/op
+BenchmarkStateOps/app_params_get-4 134480 2686 ns/op 3 extra/op 1325 B/op 30 allocs/op
+BenchmarkStateOps/acct_params_get-4 89143 3988 ns/op 3 extra/op 1709 B/op 36 allocs/op
+BenchmarkStateOps/acct_params_get-4 90428 3980 ns/op 3 extra/op 1709 B/op 36 allocs/op
+BenchmarkVerify/pop-4 6674749 53.59 ns/op 3 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/pop-4 6612631 53.5 ns/op 3 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/add-4 6256202 57.12 ns/op 3 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/add-4 6290131 57.25 ns/op 3 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/ed25519verify_bare-4 5961 62781 ns/op 7 extra/op 103 B/op 2 allocs/op
+BenchmarkVerify/ed25519verify_bare-4 5949 62762 ns/op 7 extra/op 103 B/op 2 allocs/op
+BenchmarkVerify/ecdsa_verify_k1-4 6906 50892 ns/op 7 extra/op 344 B/op 6 allocs/op
+BenchmarkVerify/ecdsa_verify_k1-4 7046 50625 ns/op 7 extra/op 344 B/op 6 allocs/op
+BenchmarkVerify/ecdsa_verify_r1-4 4321 82236 ns/op 7 extra/op 1385 B/op 24 allocs/op
+BenchmarkVerify/ecdsa_verify_r1-4 4328 83035 ns/op 7 extra/op 1385 B/op 24 allocs/op
+BenchmarkVerify/falcon_verify_FalconDet1024-4 7507 46188 ns/op 4 extra/op 2055 B/op 1 allocs/op
+BenchmarkVerify/falcon_verify_FalconDet1024-4 7453 46131 ns/op 4 extra/op 2055 B/op 1 allocs/op
+BenchmarkVerify/falcon_verify_FalconDet512-4 15012 23625 ns/op 4 extra/op 1031 B/op 1 allocs/op
+BenchmarkVerify/falcon_verify_FalconDet512-4 15325 23792 ns/op 4 extra/op 1031 B/op 1 allocs/op
+BenchmarkVerify/mldsa_verify_MLDSA44-4 2847 125947 ns/op 5 extra/op 10 B/op 0 allocs/op
+BenchmarkVerify/mldsa_verify_MLDSA44-4 2839 126052 ns/op 5 extra/op 10 B/op 0 allocs/op
+BenchmarkVerify/mldsa_verify_MLDSA65-4 1794 199616 ns/op 5 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/mldsa_verify_MLDSA65-4 1796 199641 ns/op 5 extra/op 7 B/op 0 allocs/op
+BenchmarkVerify/vrf_verify-4 1636 230709 ns/op 5 extra/op 280 B/op 6 allocs/op
+BenchmarkVerify/vrf_verify-4 1629 234073 ns/op 5 extra/op 280 B/op 6 allocs/op
+BenchmarkCheckSignature-4 43029 8182 ns/op 12320 B/op 9 allocs/op
+BenchmarkCheckSignature-4 43236 8083 ns/op 12320 B/op 9 allocs/op
+BenchmarkAddx64/add_long_stack-4 47775 7163 ns/op 17696 B/op 14 allocs/op
+BenchmarkAddx64/add_long_stack-4 49603 7216 ns/op 17696 B/op 14 allocs/op
+BenchmarkAddx64/add_small_stack-4 54541 6391 ns/op 14240 B/op 12 allocs/op
+BenchmarkAddx64/add_small_stack-4 53640 6394 ns/op 14240 B/op 12 allocs/op
+BenchmarkNopPassx1-4 91366 3570 ns/op 14240 B/op 12 allocs/op
+BenchmarkNopPassx1-4 93934 3658 ns/op 14240 B/op 12 allocs/op
+BenchmarkCheckx5-4 2799 112925 ns/op 107266 B/op 957 allocs/op
+BenchmarkCheckx5-4 3105 113360 ns/op 107267 B/op 957 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/transactions
+
+BenchmarkAppendMsgSignedTxn-4 2220879 163.3 ns/op 6.12 MB/s 0 B/op 0 allocs/op
+BenchmarkAppendMsgSignedTxn-4 2242977 158 ns/op 6.33 MB/s 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/data/transactions/verify
+
+BenchmarkTinyMan/eval-lsig-signature-4 18706 18817 ns/op 38088 B/op 90 allocs/op
+BenchmarkTinyMan/eval-lsig-signature-4 19093 18902 ns/op 38088 B/op 90 allocs/op
+BenchmarkTinyMan/group-check-actual-4 2210 154251 ns/op 100175 B/op 137 allocs/op
+BenchmarkTinyMan/group-check-actual-4 2348 153096 ns/op 100056 B/op 137 allocs/op
+BenchmarkTinyMan/group-check-all-crypto-4 1852 171281 ns/op 53949 B/op 30 allocs/op
+BenchmarkTinyMan/group-check-all-crypto-4 1894 172670 ns/op 54051 B/op 30 allocs/op
+BenchmarkLogicSigSanityCheck-4 29434 12138 ns/op 18040 B/op 14 allocs/op
+BenchmarkLogicSigSanityCheck-4 29121 12360 ns/op 18040 B/op 14 allocs/op
+BenchmarkPaysetGroups-4 17310 20893 ns/op 29030 B/op 5 allocs/op
+BenchmarkPaysetGroups-4 17541 20528 ns/op 28730 B/op 5 allocs/op
+BenchmarkTxn-4 9721 36844 ns/op 12260 B/op 5 allocs/op
+BenchmarkTxn-4 9841 36420 ns/op 12232 B/op 5 allocs/op
+
+pkg: github.com/algorand/go-algorand/data
+
+BenchmarkTxHandlerProcessing/processDecoded-4 9727 35300 ns/op 5120 B/op 53 allocs/op
+BenchmarkTxHandlerProcessing/processDecoded-4 10000 41831 ns/op 5127 B/op 53 allocs/op
+BenchmarkTxHandlerProcessing/verify.TxnGroup-4 5302 68564 ns/op 11872 B/op 16 allocs/op
+BenchmarkTxHandlerProcessing/verify.TxnGroup-4 5440 67683 ns/op 11872 B/op 16 allocs/op
+BenchmarkTxHandlerDecoderMsgp-4 22 1.4821308e+07 ns/op 8.583922e+06 B/op 28410 allocs/op
+BenchmarkTxHandlerDecoderMsgp-4 24 1.4608846e+07 ns/op 7.875258e+06 B/op 28126 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger
+
+BenchmarkCompactDeltas/account-deltas-4 500 1.1106603e+07 ns/op 2.2934888e+07 B/op 32 allocs/op
+BenchmarkCompactDeltas/account-deltas-4 500 9.543445e+06 ns/op 2.2934888e+07 B/op 32 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger/apply
+
+BenchmarkApply/asset-transfer-4 502146 619.2 ns/op 512 B/op 4 allocs/op
+BenchmarkApply/asset-transfer-4 504592 624.7 ns/op 512 B/op 4 allocs/op
+BenchmarkApply/keyreg-4 1000000 339.6 ns/op 0 B/op 0 allocs/op
+BenchmarkApply/keyreg-4 1060366 343.3 ns/op 0 B/op 0 allocs/op
+BenchmarkApply/app-call-4 2506791 142.5 ns/op 0 B/op 0 allocs/op
+BenchmarkApply/app-call-4 2542458 143.2 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger
+
+BenchmarkCompactResourceDeltas-4 19 1.634019e+07 ns/op 4.5511045e+07 B/op 101 allocs/op
+BenchmarkCompactResourceDeltas-4 20 1.6722329e+07 ns/op 4.5511016e+07 B/op 101 allocs/op
+BenchmarkTxTailCheckDup/hit-4 3982531 90.69 ns/op 48 B/op 1 allocs/op
+BenchmarkTxTailCheckDup/hit-4 3990565 91.31 ns/op 48 B/op 1 allocs/op
+BenchmarkTxTailCheckDup/miss-4 7970838 45.03 ns/op 0 B/op 0 allocs/op
+BenchmarkTxTailCheckDup/miss-4 7998780 44.98 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger/eval
+
+BenchmarkCowChild-4 5283194 68.87 ns/op 0 B/op 0 allocs/op
+BenchmarkCowChild-4 5226547 68.68 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger/eval/prefetcher
+
+BenchmarkPrefetcherApps-4 1402846 274.6 ns/op 107 B/op 1 allocs/op
+BenchmarkPrefetcherApps-4 973404 328.1 ns/op 111 B/op 1 allocs/op
+BenchmarkPrefetcherPayment-4 1524998 280.8 ns/op 82 B/op 0 allocs/op
+BenchmarkPrefetcherPayment-4 1591562 236.2 ns/op 82 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger
+
+BenchmarkBlockEvaluatorRAMNoCrypto-4 2 5.90190359e+08 ns/op 11805 ns/eval_validate_tx 5.89951148e+08 B/op 1.351131e+06 allocs/op
+BenchmarkBlockEvaluatorRAMNoCrypto-4 2 6.36660938e+08 ns/op 12734 ns/eval_validate_tx 5.899745e+08 B/op 1.351137e+06 allocs/op
+BenchmarkBlockValidationMix-4 1 1.460386518e+09 ns/op 1.863903328e+09 B/op 6.917593e+06 allocs/op
+BenchmarkBlockValidationMix-4 1 1.352956815e+09 ns/op 1.870735848e+09 B/op 6.887415e+06 allocs/op
+BenchmarkAppInt1-4 1 1.033109145e+09 ns/op 2.014230328e+09 B/op 3.070465e+06 allocs/op
+BenchmarkAppInt1-4 1 1.036251346e+09 ns/op 2.013798448e+09 B/op 3.070383e+06 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger/ledgercore
+
+BenchmarkAccountDeltasOps/upsert-4 486 718057 ns/op 3.539647e+06 B/op 35 allocs/op
+BenchmarkAccountDeltasOps/upsert-4 488 763105 ns/op 3.539634e+06 B/op 35 allocs/op
+BenchmarkAccountDeltasOps/merge-4 580 620320 ns/op 800528 B/op 66 allocs/op
+BenchmarkAccountDeltasOps/merge-4 556 685147 ns/op 800529 B/op 66 allocs/op
+BenchmarkAccountDeltasOps/optimize-4 2005 174997 ns/op 1.131184e+06 B/op 35 allocs/op
+BenchmarkAccountDeltasOps/optimize-4 1700 178328 ns/op 1.131184e+06 B/op 35 allocs/op
+BenchmarkMakeStateDelta-4 244 1.31565e+06 ns/op 2.0811616e+07 B/op 197 allocs/op
+BenchmarkMakeStateDelta-4 259 1.324467e+06 ns/op 2.0811616e+07 B/op 197 allocs/op
+
+pkg: github.com/algorand/go-algorand/ledger
+
+BenchmarkOnlineAccountsCacheRead320-4 100 4.389823e+06 ns/op 705478 B/op 4021 allocs/op
+BenchmarkOnlineAccountsCacheRead320-4 100 4.342678e+06 ns/op 705478 B/op 4021 allocs/op
+
+pkg: github.com/algorand/go-algorand/network
+
+BenchmarkMessageFilterCheck/hit-4 27492 12823 ns/op 1248 B/op 9 allocs/op
+BenchmarkMessageFilterCheck/hit-4 28732 12116 ns/op 1248 B/op 9 allocs/op
+BenchmarkMessageFilterCheck/miss-4 28540 12693 ns/op 1248 B/op 9 allocs/op
+BenchmarkMessageFilterCheck/miss-4 32844 11678 ns/op 1248 B/op 9 allocs/op
+BenchmarkGenerateMessageDigest-4 643545 554.3 ns/op 0 B/op 0 allocs/op
+BenchmarkGenerateMessageDigest-4 644163 557.1 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/network/vpack
+
+BenchmarkVpackVote/compress-4 1000000 300.9 ns/op 1857.66 MB/s 0 B/op 0 allocs/op
+BenchmarkVpackVote/compress-4 1205161 299.9 ns/op 1864.07 MB/s 0 B/op 0 allocs/op
+BenchmarkVpackVote/decompress-4 3006026 118.1 ns/op 3995.54 MB/s 0 B/op 0 allocs/op
+BenchmarkVpackVote/decompress-4 3056534 118.6 ns/op 3979.32 MB/s 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/util/bloom
+
+BenchmarkBloomFilterSet-4 3180124 112.5 ns/op 0 B/op 0 allocs/op
+BenchmarkBloomFilterSet-4 3191883 111.9 ns/op 0 B/op 0 allocs/op
+BenchmarkBloomFilterTest-4 3054363 107.9 ns/op 0 B/op 0 allocs/op
+BenchmarkBloomFilterTest-4 3324685 108.9 ns/op 0 B/op 0 allocs/op
+
+pkg: github.com/algorand/go-algorand/util/metrics
+
+BenchmarkTagCounter-4 22991744 15.55 ns/op 0 B/op 0 allocs/op
+BenchmarkTagCounter-4 21991966 14.92 ns/op 0 B/op 0 allocs/op
