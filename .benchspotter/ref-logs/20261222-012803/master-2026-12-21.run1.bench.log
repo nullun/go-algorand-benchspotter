@@ -1,0 +1,232 @@
+  [1/2]  bench  VoteVerify                            514,327 ns/op   6,888 B/op   65.0 allocs/op
+  [2/2]  bench  VoteVerify                            515,379 ns/op ±0%   6,888 B/op   65.0 allocs/op    550ms
+  [1/2]  bench  CryptoVerifierVoteVertification       225,459 ns/op   24,011 B/op   71.0 allocs/op
+  [2/2]  bench  CryptoVerifierVoteVertification       225,677 ns/op ±0%   24,011 B/op ±0%   71.0 allocs/op    550ms
+  [1/2]  bench  CryptoVerifierProposalVertification   318,634 ns/op   17,099 B/op   57.0 allocs/op
+  [2/2]  bench  CryptoVerifierProposalVertification   326,609 ns/op ±2%   17,099 B/op   57.0 allocs/op    550ms
+  [1/2]  bench  VoteDecoding                          390 ns/op   1,152 B/op   2.00 allocs/op
+  [2/2]  bench  VoteDecoding                          388 ns/op ±0%   1,152 B/op   2.00 allocs/op    710ms
+  [1/2]  bench  RouterUpdate/root                     136 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  RouterUpdate/root                     138 ns/op ±1%   0.000 B/op   0.000 allocs/op    510ms
+  [1/2]  bench  RouterUpdate/round                    73.6 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  RouterUpdate/round                    73.7 ns/op ±0%   0.000 B/op   0.000 allocs/op    440ms
+  [1/2]  bench  NoiseSentinelHash                     41,272 ns/op   1,588 MB/s   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  NoiseSentinelHash                     41,249 ns/op ±0%   1,589 MB/s ±0%   0.000 B/op   0.000 allocs/op    360ms
+  [1/2]  bench  NoiseSentinelLoop                     7,635 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  NoiseSentinelLoop                     7,638 ns/op ±0%   0.000 B/op   0.000 allocs/op    430ms
+  [1/2]  bench  BatchVerifierImpls/libsodium_single   4,694,075 ns/op   21,264 B/op   261 allocs/op
+  [2/2]  bench  BatchVerifierImpls/libsodium_single   4,689,948 ns/op ±0%   21,264 B/op   261 allocs/op    360ms
+  [1/2]  bench  BatchVerifierImpls/libsodium_batch    1,911,750 ns/op   26,094 B/op   12.0 allocs/op
+  [2/2]  bench  BatchVerifierImpls/libsodium_batch    1,900,993 ns/op ±1%   26,079 B/op ±0%   12.0 allocs/op    550ms
+  [1/2]  bench  BatchVerifierImpls/ed25519consensus   1,873,670 ns/op   268,253 B/op   73.0 allocs/op
+  [2/2]  bench  BatchVerifierImpls/ed25519consensus   1,876,635 ns/op ±0%   268,239 B/op ±0%   73.0 allocs/op    540ms
+  [1/2]  bench  Hash                                  256 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  Hash                                  259 ns/op ±1%   0.000 B/op   0.000 allocs/op    620ms
+  [1/2]  bench  SignVerify                            91,906 ns/op   336 B/op   10.0 allocs/op
+  [2/2]  bench  SignVerify                            91,005 ns/op ±1%   336 B/op   10.0 allocs/op    360ms
+  [1/2]  bench  Verify25519/libsodium                 71,799 ns/op   128 B/op   4.00 allocs/op
+  [2/2]  bench  Verify25519/libsodium                 72,642 ns/op ±1%   128 B/op   4.00 allocs/op    820ms
+  [1/2]  bench  Verify25519/ed25519consensus          62,125 ns/op   32.0 B/op   2.00 allocs/op
+  [2/2]  bench  Verify25519/ed25519consensus          62,057 ns/op ±0%   32.0 B/op   2.00 allocs/op    490ms
+  [1/2]  bench  OneTimeSigBatchVerification/libsodium_singles  221,254 ns/op   1,303 B/op   24.0 allocs/op
+  [2/2]  bench  OneTimeSigBatchVerification/libsodium_singles  220,658 ns/op ±0%   1,304 B/op ±0%   24.0 allocs/op    640ms
+  [1/2]  bench  OneTimeSigBatchVerification/libsodium_batch  187,766 ns/op   1,146 B/op   17.0 allocs/op
+  [2/2]  bench  OneTimeSigBatchVerification/libsodium_batch  188,259 ns/op ±0%   1,145 B/op ±0%   17.0 allocs/op    660ms
+  [1/2]  bench  OneTimeSigBatchVerification/ed25519consensus_batch  133,066 ns/op   14,280 B/op   18.0 allocs/op
+  [2/2]  bench  OneTimeSigBatchVerification/ed25519consensus_batch  133,081 ns/op ±0%   14,280 B/op   18.0 allocs/op    690ms
+  [1/2]  bench  VrfVerify                             242,533 ns/op   176 B/op   3.00 allocs/op
+  [2/2]  bench  VrfVerify                             244,265 ns/op ±1%   176 B/op   3.00 allocs/op    720ms
+  [1/2]  bench  AppRateLimiter_TxgroupToKeys          22,304 ns/op   9,512 B/op   3.00 allocs/op
+  [2/2]  bench  AppRateLimiter_TxgroupToKeys          21,645 ns/op ±3%   9,512 B/op   3.00 allocs/op    870ms
+  [1/2]  bench  AddressFormatting                     339 ns/op   128 B/op   2.00 allocs/op
+  [2/2]  bench  AddressFormatting                     338 ns/op ±0%   128 B/op   2.00 allocs/op    340ms
+  [1/2]  bench  UnmarshalChecksumAddress              824 ns/op   192 B/op   3.00 allocs/op
+  [2/2]  bench  UnmarshalChecksumAddress              823 ns/op ±0%   192 B/op   3.00 allocs/op    350ms
+  [1/2]  bench  CodecRealistic/encode-signed-pay      783 ns/op   2,688 B/op   1.00 allocs/op
+  [2/2]  bench  CodecRealistic/encode-signed-pay      779 ns/op ±0%   2,688 B/op   1.00 allocs/op    320ms
+  [1/2]  bench  CodecRealistic/decode-signed-pay      289 ns/op   64.0 B/op   3.00 allocs/op
+  [2/2]  bench  CodecRealistic/decode-signed-pay      289 ns/op ±0%   64.0 B/op   3.00 allocs/op    650ms
+  [1/2]  bench  CodecRealistic/encode-signed-appl     898 ns/op   3,072 B/op   1.00 allocs/op
+  [2/2]  bench  CodecRealistic/encode-signed-appl     889 ns/op ±1%   3,072 B/op   1.00 allocs/op    660ms
+  [1/2]  bench  CodecRealistic/decode-signed-appl     717 ns/op   376 B/op   13.0 allocs/op
+  [2/2]  bench  CodecRealistic/decode-signed-appl     719 ns/op ±0%   376 B/op   13.0 allocs/op    650ms
+  [1/2]  bench  CodecRealistic/encode-block-header    857 ns/op   1,824 B/op   3.00 allocs/op
+  [2/2]  bench  CodecRealistic/encode-block-header    855 ns/op ±0%   1,824 B/op   3.00 allocs/op    320ms
+  [1/2]  bench  CodecRealistic/decode-block-header    945 ns/op   720 B/op   9.00 allocs/op
+  [2/2]  bench  CodecRealistic/decode-block-header    939 ns/op ±1%   720 B/op   9.00 allocs/op    310ms
+  [1/2]  bench  HashObj/txn                           1,804 ns/op   3,936 B/op   3.00 allocs/op
+  [2/2]  bench  HashObj/txn                           1,809 ns/op ±0%   3,936 B/op   3.00 allocs/op    340ms
+  [1/2]  bench  HashObj/block-header                  3,029 ns/op   3,552 B/op   5.00 allocs/op
+  [2/2]  bench  HashObj/block-header                  3,018 ns/op ±0%   3,552 B/op   5.00 allocs/op    380ms
+  [1/2]  bench  AppendMsgBlockHeader                  58.6 ns/op   17.1 MB/s   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  AppendMsgBlockHeader                  58.6 ns/op   17.1 MB/s   0.000 B/op   0.000 allocs/op    420ms
+  [1/2]  bench  Sortition                             535,570 ns/op   1,825 B/op   21.0 allocs/op
+  [2/2]  bench  Sortition                             534,544 ns/op ±0%   1,825 B/op   21.0 allocs/op    420ms
+  [1/2]  bench  StatusCachePut                        1,329 ns/op   220 B/op   1.00 allocs/op
+  [2/2]  bench  StatusCachePut                        1,341 ns/op ±1%   220 B/op   1.00 allocs/op    380ms
+  [1/2]  bench  StatusCacheCheckHit                   346 ns/op   19.0 B/op   2.00 allocs/op
+  [2/2]  bench  StatusCacheCheckHit                   346 ns/op ±0%   19.0 B/op   2.00 allocs/op    360ms
+  [1/2]  bench  StatusCacheCheckMiss                  144 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  StatusCacheCheckMiss                  144 ns/op ±0%   0.000 B/op   0.000 allocs/op    520ms
+  [1/2]  bench  TxnIDs/signed-txn-id                  781 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  TxnIDs/signed-txn-id                  780 ns/op ±0%   0.000 B/op   0.000 allocs/op    360ms
+  [1/2]  bench  TxnIDs/group-id                       18,786 ns/op   2,275 B/op   4.00 allocs/op
+  [2/2]  bench  TxnIDs/group-id                       18,658 ns/op ±1%   2,275 B/op   4.00 allocs/op    550ms
+  [1/2]  bench  WellFormed/pay                        185 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  WellFormed/pay                        185 ns/op ±0%   0.000 B/op   0.000 allocs/op    550ms
+  [1/2]  bench  WellFormed/axfer                      160 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  WellFormed/axfer                      160 ns/op ±0%   0.000 B/op   0.000 allocs/op    520ms
+  [1/2]  bench  WellFormed/acfg                       172 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  WellFormed/acfg                       168 ns/op ±2%   0.000 B/op   0.000 allocs/op    520ms
+  [1/2]  bench  WellFormed/appl                       216 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  WellFormed/appl                       216 ns/op ±0%   0.000 B/op   0.000 allocs/op    580ms
+  [1/2]  bench  WellFormed/keyreg                     216 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  WellFormed/keyreg                     218 ns/op ±1%   0.000 B/op   0.000 allocs/op    580ms
+  [1/2]  bench  Assemble                              358,403 ns/op   328,781 B/op   3,260 allocs/op
+  [2/2]  bench  Assemble                              356,527 ns/op ±1%   328,782 B/op ±0%   3,260 allocs/op    390ms
+  [1/2]  bench  Disassemble                           65,227 ns/op   49,982 B/op   888 allocs/op
+  [2/2]  bench  Disassemble                           66,794 ns/op ±2%   49,982 B/op   888 allocs/op    670ms
+  [1/2]  bench  BoxOps/box_get                        3,292 ns/op   3.00 extra/op   3,364 B/op   33.0 allocs/op
+  [2/2]  bench  BoxOps/box_get                        3,301 ns/op ±0%   3.00 extra/op   3,364 B/op ±0%   33.0 allocs/op    430ms
+  [1/2]  bench  BoxOps/box_len                        2,808 ns/op   3.00 extra/op   1,024 B/op   31.0 allocs/op
+  [2/2]  bench  BoxOps/box_len                        2,766 ns/op ±2%   3.00 extra/op   1,024 B/op   31.0 allocs/op    430ms
+  [1/2]  bench  BoxOps/box_extract                    3,248 ns/op   4.00 extra/op   1,522 B/op   37.0 allocs/op
+  [2/2]  bench  BoxOps/box_extract                    3,234 ns/op ±0%   4.00 extra/op   1,522 B/op ±0%   37.0 allocs/op    440ms
+  [1/2]  bench  BoxOps/box_replace                    2,887 ns/op   3.00 extra/op   1,308 B/op   34.0 allocs/op
+  [2/2]  bench  BoxOps/box_replace                    2,992 ns/op ±4%   3.00 extra/op   1,309 B/op ±0%   34.0 allocs/op    460ms
+  [1/2]  bench  BoxOps/box_splice                     3,642 ns/op   4.00 extra/op   1,626 B/op   42.0 allocs/op
+  [2/2]  bench  BoxOps/box_splice                     3,620 ns/op ±1%   4.00 extra/op   1,626 B/op   42.0 allocs/op    450ms
+  [1/2]  bench  BoxOps/box_put                        2,960 ns/op   3.00 extra/op   2,088 B/op   31.0 allocs/op
+  [2/2]  bench  BoxOps/box_put                        2,971 ns/op ±0%   3.00 extra/op   2,088 B/op   31.0 allocs/op    430ms
+  [1/2]  bench  BoxOps/box_resize                     5,781 ns/op   5.00 extra/op   1,787 B/op   53.0 allocs/op
+  [2/2]  bench  BoxOps/box_resize                     5,772 ns/op ±0%   5.00 extra/op   1,787 B/op ±0%   53.0 allocs/op    480ms
+  [1/2]  bench  BoxOps/box_create_del                 5,506 ns/op   6.00 extra/op   1,778 B/op   54.0 allocs/op
+  [2/2]  bench  BoxOps/box_create_del                 5,500 ns/op ±0%   6.00 extra/op   1,779 B/op ±0%   54.0 allocs/op    490ms
+  [1/2]  bench  InnerTxn/pay                          22,089 ns/op   25,205 B/op   129 allocs/op
+  [2/2]  bench  InnerTxn/pay                          21,896 ns/op ±1%   25,205 B/op   129 allocs/op    580ms
+  [1/2]  bench  InnerTxn/axfer                        22,144 ns/op   25,181 B/op   134 allocs/op
+  [2/2]  bench  InnerTxn/axfer                        22,303 ns/op ±1%   25,181 B/op   134 allocs/op    590ms
+  [1/2]  bench  InnerTxn/appl                         21,548 ns/op   33,110 B/op   100 allocs/op
+  [2/2]  bench  InnerTxn/appl                         21,497 ns/op ±0%   33,110 B/op   100 allocs/op    580ms
+  [1/2]  bench  StateOps/app_global_get               1,639 ns/op   2.00 extra/op   678 B/op   21.0 allocs/op
+  [2/2]  bench  StateOps/app_global_get               1,648 ns/op ±1%   2.00 extra/op   678 B/op   21.0 allocs/op    390ms
+  [1/2]  bench  StateOps/app_global_put               2,488 ns/op   2.00 extra/op   1,354 B/op   27.0 allocs/op
+  [2/2]  bench  StateOps/app_global_put               2,499 ns/op ±0%   2.00 extra/op   1,354 B/op   27.0 allocs/op    410ms
+  [1/2]  bench  StateOps/app_global_del               1,182 ns/op   1.00 extra/op   499 B/op   15.0 allocs/op
+  [2/2]  bench  StateOps/app_global_del               1,188 ns/op ±0%   1.00 extra/op   499 B/op   15.0 allocs/op    360ms
+  [1/2]  bench  StateOps/app_local_get                2,391 ns/op   3.00 extra/op   913 B/op   29.0 allocs/op
+  [2/2]  bench  StateOps/app_local_get                2,387 ns/op ±0%   3.00 extra/op   913 B/op   29.0 allocs/op    420ms
+  [1/2]  bench  StateOps/app_local_put                2,765 ns/op   3.00 extra/op   1,166 B/op   33.0 allocs/op
+  [2/2]  bench  StateOps/app_local_put                2,768 ns/op ±0%   3.00 extra/op   1,166 B/op   33.0 allocs/op    430ms
+  [1/2]  bench  StateOps/app_local_del                1,970 ns/op   2.00 extra/op   702 B/op   23.0 allocs/op
+  [2/2]  bench  StateOps/app_local_del                1,970 ns/op ±0%   2.00 extra/op   702 B/op   23.0 allocs/op    410ms
+  [1/2]  bench  StateOps/asset_holding_get            3,291 ns/op   4.00 extra/op   1,277 B/op   36.0 allocs/op
+  [2/2]  bench  StateOps/asset_holding_get            3,307 ns/op ±0%   4.00 extra/op   1,277 B/op   36.0 allocs/op    440ms
+  [1/2]  bench  StateOps/asset_params_get             2,854 ns/op   3.00 extra/op   1,509 B/op   34.0 allocs/op
+  [2/2]  bench  StateOps/asset_params_get             2,842 ns/op ±0%   3.00 extra/op   1,510 B/op ±0%   34.0 allocs/op    420ms
+  [1/2]  bench  StateOps/app_params_get               2,704 ns/op   3.00 extra/op   1,325 B/op   30.0 allocs/op
+  [2/2]  bench  StateOps/app_params_get               2,709 ns/op ±0%   3.00 extra/op   1,325 B/op   30.0 allocs/op    430ms
+  [1/2]  bench  StateOps/acct_params_get              3,969 ns/op   3.00 extra/op   1,709 B/op   36.0 allocs/op
+  [2/2]  bench  StateOps/acct_params_get              3,961 ns/op ±0%   3.00 extra/op   1,709 B/op   36.0 allocs/op    440ms
+  [1/2]  bench  Verify/pop                            54.4 ns/op   3.00 extra/op   7.00 B/op   0.000 allocs/op
+  [2/2]  bench  Verify/pop                            54.7 ns/op ±1%   3.00 extra/op   7.00 B/op   0.000 allocs/op    530ms
+  [1/2]  bench  Verify/add                            58.1 ns/op   3.00 extra/op   7.00 B/op   0.000 allocs/op
+  [2/2]  bench  Verify/add                            58.1 ns/op ±0%   3.00 extra/op   7.00 B/op   0.000 allocs/op    530ms
+  [1/2]  bench  Verify/ed25519verify_bare             73,251 ns/op   7.00 extra/op   104 B/op   2.00 allocs/op
+  [2/2]  bench  Verify/ed25519verify_bare             72,349 ns/op ±1%   7.00 extra/op   104 B/op   2.00 allocs/op    500ms
+  [1/2]  bench  Verify/ecdsa_verify_k1                57,489 ns/op   7.00 extra/op   345 B/op   6.00 allocs/op
+  [2/2]  bench  Verify/ecdsa_verify_k1                58,062 ns/op ±1%   7.00 extra/op   345 B/op   6.00 allocs/op    540ms
+  [1/2]  bench  Verify/ecdsa_verify_r1                81,733 ns/op   7.00 extra/op   1,385 B/op   24.0 allocs/op
+  [2/2]  bench  Verify/ecdsa_verify_r1                82,106 ns/op ±0%   7.00 extra/op   1,385 B/op   24.0 allocs/op    530ms
+  [1/2]  bench  Verify/falcon_verify_FalconDet1024    49,297 ns/op   4.00 extra/op   2,055 B/op   1.00 allocs/op
+  [2/2]  bench  Verify/falcon_verify_FalconDet1024    50,018 ns/op ±1%   4.00 extra/op   2,056 B/op ±0%   1.00 allocs/op    970ms
+  [1/2]  bench  Verify/falcon_verify_FalconDet512     27,216 ns/op   4.00 extra/op   1,031 B/op   1.00 allocs/op
+  [2/2]  bench  Verify/falcon_verify_FalconDet512     26,046 ns/op ±4%   4.00 extra/op   1,031 B/op   1.00 allocs/op    1.09s
+  [1/2]  bench  Verify/mldsa_verify_MLDSA44           137,362 ns/op   5.00 extra/op   10.0 B/op   0.000 allocs/op
+  [2/2]  bench  Verify/mldsa_verify_MLDSA44           137,420 ns/op ±0%   5.00 extra/op   10.5 B/op ±5%   0.000 allocs/op    780ms
+  [1/2]  bench  Verify/mldsa_verify_MLDSA65           218,942 ns/op   5.00 extra/op   8.00 B/op   0.000 allocs/op
+  [2/2]  bench  Verify/mldsa_verify_MLDSA65           217,859 ns/op ±0%   5.00 extra/op   8.00 B/op   0.000 allocs/op    950ms
+  [1/2]  bench  Verify/vrf_verify                     247,363 ns/op   5.00 extra/op   281 B/op   6.00 allocs/op
+  [2/2]  bench  Verify/vrf_verify                     245,148 ns/op ±1%   5.00 extra/op   282 B/op ±0%   6.00 allocs/op    520ms
+  [1/2]  bench  CheckSignature                        8,716 ns/op   12,320 B/op   9.00 allocs/op
+  [2/2]  bench  CheckSignature                        8,653 ns/op ±1%   12,320 B/op   9.00 allocs/op    440ms
+  [1/2]  bench  Addx64/add_long_stack                 7,374 ns/op   17,696 B/op   14.0 allocs/op
+  [2/2]  bench  Addx64/add_long_stack                 7,294 ns/op ±1%   17,696 B/op   14.0 allocs/op    410ms
+  [1/2]  bench  Addx64/add_small_stack                6,538 ns/op   14,240 B/op   12.0 allocs/op
+  [2/2]  bench  Addx64/add_small_stack                6,555 ns/op ±0%   14,240 B/op   12.0 allocs/op    420ms
+  [1/2]  bench  NopPassx1                             3,803 ns/op   14,240 B/op   12.0 allocs/op
+  [2/2]  bench  NopPassx1                             3,898 ns/op ±2%   14,240 B/op   12.0 allocs/op    380ms
+  [1/2]  bench  Checkx5                               116,372 ns/op   107,266 B/op   957 allocs/op
+  [2/2]  bench  Checkx5                               116,513 ns/op ±0%   107,266 B/op   957 allocs/op    360ms
+  [1/2]  bench  AppendMsgSignedTxn                    122 ns/op   8.22 MB/s   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  AppendMsgSignedTxn                    122 ns/op ±0%   8.20 MB/s ±0%   0.000 B/op   0.000 allocs/op    480ms
+  [1/2]  bench  TinyMan/eval-lsig-signature           19,761 ns/op   38,088 B/op   90.0 allocs/op
+  [2/2]  bench  TinyMan/eval-lsig-signature           19,861 ns/op ±1%   38,088 B/op   90.0 allocs/op    560ms
+  [1/2]  bench  TinyMan/group-check-actual            198,467 ns/op   82,632 B/op   141 allocs/op
+  [2/2]  bench  TinyMan/group-check-actual            198,680 ns/op ±0%   82,580 B/op ±0%   141 allocs/op    1.18s
+  [1/2]  bench  TinyMan/group-check-all-crypto        179,153 ns/op   54,295 B/op   30.0 allocs/op
+  [2/2]  bench  TinyMan/group-check-all-crypto        178,807 ns/op ±0%   54,257 B/op ±0%   30.0 allocs/op    340ms
+  [1/2]  bench  LogicSigSanityCheck                   11,110 ns/op   15,112 B/op   15.0 allocs/op
+  [2/2]  bench  LogicSigSanityCheck                   11,129 ns/op ±0%   15,112 B/op   15.0 allocs/op    470ms
+  [1/2]  bench  PaysetGroups                          45,422 ns/op   26,655 B/op   9.00 allocs/op
+  [2/2]  bench  PaysetGroups                          45,668 ns/op ±1%   26,642 B/op ±0%   9.00 allocs/op    870ms
+  [1/2]  bench  Txn                                   37,961 ns/op   12,299 B/op   5.00 allocs/op
+  [2/2]  bench  Txn                                   37,895 ns/op ±0%   12,284 B/op ±0%   5.00 allocs/op    1.2s
+  [1/2]  bench  TxHandlerProcessing/processDecoded    43,352 ns/op   5,120 B/op   53.0 allocs/op
+  [2/2]  bench  TxHandlerProcessing/processDecoded    45,683 ns/op ±5%   5,137 B/op ±0%   53.0 allocs/op    530ms
+  [1/2]  bench  TxHandlerProcessing/verify.TxnGroup   81,049 ns/op   11,872 B/op   16.0 allocs/op
+  [2/2]  bench  TxHandlerProcessing/verify.TxnGroup   81,385 ns/op ±0%   11,872 B/op   16.0 allocs/op    540ms
+  [1/2]  bench  TxHandlerDecoderMsgp                  11,600,439 ns/op   6,761,652 B/op   27,679 allocs/op
+  [2/2]  bench  TxHandlerDecoderMsgp                  11,530,432 ns/op ±1%   6,438,347 B/op ±5%   27,550 allocs/op ±0%    1.02s
+  [1/2]  bench  CompactDeltas/account-deltas          12,692,755 ns/op   22,934,888 B/op   32.0 allocs/op
+  [2/2]  bench  CompactDeltas/account-deltas          11,715,535 ns/op ±8%   22,934,888 B/op   32.0 allocs/op    7.28s
+  [1/2]  bench  Apply/asset-transfer                  688 ns/op   512 B/op   4.00 allocs/op
+  [2/2]  bench  Apply/asset-transfer                  688 ns/op ±0%   512 B/op   4.00 allocs/op    310ms
+  [1/2]  bench  Apply/keyreg                          400 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  Apply/keyreg                          400 ns/op ±0%   0.000 B/op   0.000 allocs/op    360ms
+  [1/2]  bench  Apply/app-call                        170 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  Apply/app-call                        169 ns/op ±0%   0.000 B/op   0.000 allocs/op    530ms
+  [1/2]  bench  CompactResourceDeltas                 16,983,150 ns/op   45,511,016 B/op   101 allocs/op
+  [2/2]  bench  CompactResourceDeltas                 17,771,114 ns/op ±4%   45,511,019 B/op ±0%   101 allocs/op    800ms
+  [1/2]  bench  TxTailCheckDup/hit                    82.0 ns/op   48.0 B/op   1.00 allocs/op
+  [2/2]  bench  TxTailCheckDup/hit                    81.9 ns/op ±0%   48.0 B/op   1.00 allocs/op    430ms
+  [1/2]  bench  TxTailCheckDup/miss                   47.7 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  TxTailCheckDup/miss                   47.5 ns/op ±0%   0.000 B/op   0.000 allocs/op    410ms
+  [1/2]  bench  CowChild                              68.5 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  CowChild                              69.1 ns/op ±1%   0.000 B/op   0.000 allocs/op    430ms
+  [1/2]  bench  PrefetcherApps                        349 ns/op   111 B/op   1.00 allocs/op
+  [2/2]  bench  PrefetcherApps                        351 ns/op ±0%   111 B/op   1.00 allocs/op    900ms
+  [1/2]  bench  PrefetcherPayment                     332 ns/op   84.0 B/op   0.000 allocs/op
+  [2/2]  bench  PrefetcherPayment                     312 ns/op ±6%   84.0 B/op   0.000 allocs/op    1.65s
+  [1/2]  bench  BlockEvaluatorRAMNoCrypto             728,055,563 ns/op   14,562 ns/eval_validate_tx   589,932,424 B/op   1,351,114 allocs/op
+  [2/2]  bench  BlockEvaluatorRAMNoCrypto             731,844,601 ns/op ±1%   14,638 ns/eval_validate_tx ±1%   589,948,810 B/op ±0%   1,351,116 allocs/op ±0%    11.83s
+  [1/2]  bench  BlockValidationMix                    1,611,484,815 ns/op   1,857,781,592 B/op   6,896,380 allocs/op
+  [2/2]  bench  BlockValidationMix                    1,583,047,020 ns/op ±2%   1,865,627,756 B/op ±0%   6,911,634 allocs/op ±0%    11.51s
+  [1/2]  bench  AppInt1                               1,160,392,743 ns/op   2,014,011,560 B/op   3,070,448 allocs/op
+  [2/2]  bench  AppInt1                               1,176,571,699 ns/op ±1%   2,013,920,108 B/op ±0%   3,070,437 allocs/op ±0%    2.96s
+  [1/2]  bench  AccountDeltasOps/upsert               680,513 ns/op   3,539,633 B/op   35.0 allocs/op
+  [2/2]  bench  AccountDeltasOps/upsert               682,441 ns/op ±0%   3,539,633 B/op   35.0 allocs/op    420ms
+  [1/2]  bench  AccountDeltasOps/merge                649,465 ns/op   800,529 B/op   66.0 allocs/op
+  [2/2]  bench  AccountDeltasOps/merge                647,496 ns/op ±0%   800,529 B/op ±0%   66.0 allocs/op    790ms
+  [1/2]  bench  AccountDeltasOps/optimize             142,223 ns/op   1,131,185 B/op   35.0 allocs/op
+  [2/2]  bench  AccountDeltasOps/optimize             142,497 ns/op ±0%   1,131,185 B/op   35.0 allocs/op    890ms
+  [1/2]  bench  MakeStateDelta                        1,995,572 ns/op   20,811,621 B/op   197 allocs/op
+  [2/2]  bench  MakeStateDelta                        1,657,930 ns/op ±20%   20,811,619 B/op ±0%   197 allocs/op    820ms
+  [1/2]  bench  OnlineAccountsCacheRead320            3,420,295 ns/op   705,478 B/op   4,021 allocs/op
+  [2/2]  bench  OnlineAccountsCacheRead320            3,366,875 ns/op ±2%   705,478 B/op   4,021 allocs/op    330ms
+  [1/2]  bench  MessageFilterCheck/hit                14,788 ns/op   1,248 B/op   9.00 allocs/op
+  [2/2]  bench  MessageFilterCheck/hit                14,609 ns/op ±1%   1,248 B/op   9.00 allocs/op    550ms
+  [1/2]  bench  MessageFilterCheck/miss               13,902 ns/op   1,248 B/op   9.00 allocs/op
+  [2/2]  bench  MessageFilterCheck/miss               13,179 ns/op ±5%   1,248 B/op   9.00 allocs/op    470ms
+  [1/2]  bench  GenerateMessageDigest                 511 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  GenerateMessageDigest                 511 ns/op ±0%   0.000 B/op   0.000 allocs/op    370ms
+  [1/2]  bench  VpackVote/compress                    307 ns/op   1,818 MB/s   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  VpackVote/compress                    308 ns/op ±0%   1,816 MB/s ±0%   0.000 B/op   0.000 allocs/op    310ms
+  [1/2]  bench  VpackVote/decompress                  127 ns/op   3,712 MB/s   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  VpackVote/decompress                  131 ns/op ±3%   3,612 MB/s ±3%   0.000 B/op   0.000 allocs/op    490ms
+  [1/2]  bench  BloomFilterSet                        105 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  BloomFilterSet                        126 ns/op ±16%   0.000 B/op   0.000 allocs/op    2.01s
+  [1/2]  bench  BloomFilterTest                       101 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  BloomFilterTest                       101 ns/op ±0%   0.000 B/op   0.000 allocs/op    2.14s
+  [1/2]  bench  TagCounter                            16.2 ns/op   0.000 B/op   0.000 allocs/op
+  [2/2]  bench  TagCounter                            15.8 ns/op ±2%   0.000 B/op   0.000 allocs/op    360ms
